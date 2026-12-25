@@ -1,5 +1,3 @@
-"""surgerylab.py: algorithms from simply connected surgery theory. Standard library only.
-
 Contents
   1. Integral symmetric forms: determinant, inertia, signature, classification of
      indefinite unimodular lattices.
@@ -14,8 +12,7 @@ import sys
 from fractions import Fraction
 from math import comb, factorial, prod
 
-
-# ---------- 1. Integral symmetric forms ----------
+1. Integral symmetric forms
 
 def det(M):
     """Exact determinant of an integer matrix (Bareiss fraction-free elimination)."""
@@ -112,8 +109,7 @@ def classify_unimodular(M):
         return f"{abs(k)} {'E8' if k >= 0 else '-E8'} + {min(p, q)} H  (even)"
     return f"{p} <1> + {q} <-1>  (odd)"
 
-
-# ---------- 2. Quadratic forms over F_2 ----------
+2. Quadratic forms over F_2 
 # A vector is a bitmask. B is a list of row bitmasks (alternating, nondegenerate);
 # qb[i] = q(e_i); q(x + y) = q(x) + q(y) + B(x, y).
 
@@ -178,7 +174,7 @@ def singular_lagrangian(B, qb):
     return out
 
 
-# ---------- 3. Hirzebruch genera ----------
+3. Hirzebruch genera
 
 def bernoulli(n):
     """Bernoulli number B_n as a Fraction (B_1 = -1/2)."""
@@ -267,7 +263,7 @@ def format_poly(poly):
     return " + ".join(terms) or "0"
 
 
-# ---------- 4. Eells-Kuiper invariant ----------
+4. Eells-Kuiper invariant 
 
 def eells_kuiper(p1sq, sigma):
     """mu(M) = (p_1^2 - 4 sigma) / 896 mod 1 for M = boundary of a spin 8-manifold W.
@@ -297,8 +293,7 @@ def theta7_class(h):
     """
     return int(milnor_sphere_mu(h, 1 - h) * 28) % 28
 
-
-# ---------- 5. Kervaire-Milnor groups and the surgery obstruction ----------
+ 5. Kervaire-Milnor groups and the surgery obstruction
 
 KERVAIRE_DIMS = {2, 6, 14, 30, 62, 126}  # dimensions with a framed manifold of Kervaire invariant 1
 
@@ -332,9 +327,7 @@ def surgery_obstruction(n, form):
         return arf(*form)
     return 0
 
-
-# ---------- command line ----------
-
+command line 
 def _matrix(s):
     return [[int(x) for x in r.split()] for r in s.split(";")]
 
