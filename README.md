@@ -121,7 +121,7 @@ In the first form both hyperbolic planes have `q = 1` on both basis vectors, so 
 
 # Basic scope and some limitations
 
-Simply connected only. Wall's groups `L_n(Z[pi])` for nontrivial fundamental groups are not implemented. The simply connected case reduces to signatures and Arf invariants, which is what the code computes.
+Wall's groups `L_n(Z[pi])` for nontrivial fundamental groups are not implemented. The simply connected case reduces to signatures and Arf invariants, which is what the code computes.
 *The kernel form is an input. SurgeryLab does not compute it from a manifold, since that needs a geometric model. It takes the kernel form (or `(B, q)` over `F_2`) and performs the algebra.
 `Theta_n` itself is not computed.** Only the subgroup `bP_{n+1}` is, because `Theta_n / bP_{n+1}` depends on the stable homotopy groups of spheres and the image of J.
 Dimension 126.** Browder showed that a framed manifold of Kervaire invariant one can only exist in dimensions `2^j - 2`. Hill, Hopkins and Ravenel excluded `j >= 8`, which left 126 as the last open case. `KERVAIRE_DIMS` includes 126 on the strength of the 2024 announcement by Lin, Wang and Xu. Please check the paper.
