@@ -1,6 +1,6 @@
 # SurgeryLab
 
-Computational tools for simply connected surgery theory and high-dimensional manifold topology. SurgeryLab implements the algorithms behind the classification of homotopy spheres: the algebra of quadratic forms, the surgery obstruction, Hirzebruch genera, the Eells–Kuiper invariant and the order of the Kervaire–Milnor groups `bP_k`. It is a single Python module using only the standard library and exact arithmetic (`int` and `Fraction`).
+Computational tools for simply connected surgery theory and high-dimensional manifold topology 
 
 Author: [Qaws320](https://github.com/Qaws320)
 
